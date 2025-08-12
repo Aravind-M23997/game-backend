@@ -1,0 +1,124 @@
+{
+  "games": [
+    {
+      "id": "1",
+      "title": "Elden Ring",
+      "genre": "Action RPG",
+      "rating": 4.9,
+      "price": 1200,
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg"
+    },
+    {
+      "id": "2",
+      "title": "God of War",
+      "genre": "Action",
+      "rating": 4.7,
+      "price": 3999,
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Legend of Zelda",
+      "genre": "Action RPG",
+      "rating": 4.9,
+      "price": 2999,
+      "thumbnail": "https://cdna.artstation.com/p/assets/images/images/062/766/362/large/yves-barthez-zelda-tearsofthekingdom-yves-barthez-light.jpg?1683892983"
+    },
+    {
+      "id": "4",
+      "title": "Spoidermon",
+      "genre": "Action",
+      "rating": 4.7,
+      "price": 2199,
+      "thumbnail": "https://external-preview.redd.it/uTurif3DUoD-SU3gMC95NyDlVGEQG6kiaadH7b5pLDQ.jpg?width=640&crop=smart&auto=webp&s=6e60e2954b398140b2d1ac8bde156351816102c0"
+    },
+    {
+      "id": "4",
+      "title": "God of War Ragnarok",
+      "genre": "Action",
+      "rating": 4.7,
+      "price": 999,
+      "thumbnail": "https://tse1.mm.bing.net/th/id/OIP.movlJFJ2cfsJp4uN5jd7uQHaJx?rs=1&pid=ImgDetMain&o=7&rm=3"
+    }
+  ],
+  "cart": [
+    {
+      "id": "2",
+      "title": "God of War",
+      "genre": "Action",
+      "rating": 4.7,
+      "price": 3999,
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Legend of Zelda",
+      "genre": "Action RPG",
+      "rating": 4.9,
+      "price": 2999,
+      "thumbnail": "https://cdna.artstation.com/p/assets/images/images/062/766/362/large/yves-barthez-zelda-tearsofthekingdom-yves-barthez-light.jpg?1683892983"
+    }
+  ],
+  "orders": [
+    {
+      "id": "bf5d",
+      "customer": {
+        "name": "fd rgvfdgg",
+        "email": "sfdssdfs@gmail.co",
+        "address": "fdaedsfdsa",
+        "phone": "3424353245",
+        "payment": "342536563"
+      },
+      "items": [
+        {
+          "id": "2",
+          "title": "God of War",
+          "genre": "Action",
+          "rating": 4.7,
+          "price": 3999,
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg"
+        }
+      ],
+      "total": 3999,
+      "date": "2025-08-05T15:50:36.637Z"
+    },
+    {
+      "id": "fd60",
+      "customer": {
+        "name": "asdafa",
+        "email": "asfasd@gmail.com",
+        "address": "fasdfsfd",
+        "phone": "345525r34",
+        "payment": "32452"
+      },
+      "items": [
+        {
+          "id": "2",
+          "title": "God of War",
+          "genre": "Action",
+          "rating": 4.7,
+          "price": 3999,
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg"
+        },
+        {
+          "id": "2",
+          "title": "God of War",
+          "genre": "Action",
+          "rating": 4.7,
+          "price": 3999,
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg"
+        },
+        {
+          "id": "3",
+          "title": "The Legend of Zelda",
+          "genre": "Action RPG",
+          "rating": 4.9,
+          "price": 2999,
+          "thumbnail": "https://cdna.artstation.com/p/assets/images/images/062/766/362/large/yves-barthez-zelda-tearsofthekingdom-yves-barthez-light.jpg?1683892983"
+        }
+      ],
+      "total": 10997,
+      "date": "2025-08-05T15:52:14.060Z"
+    }
+  ]
+}
